@@ -30,36 +30,17 @@ docker compose up -d
 http://YOUR_SERVER_IP:8899
 ```
 
-## 上传到 GitHub 私有仓库
+## GitHub 仓库
 
-### 方式一：GitHub 网页创建
+公开仓库地址为：
 
-1. 登录 GitHub
-2. 点击 `New repository`
-3. 仓库名填写 `jxc-new`
-4. 选择 `Private`
-5. 不要勾选初始化 README
-6. 创建后按页面提示执行：
-
-```bash
-cd jxc_code_sanitized_20261126
-git init
-git add .
-git commit -m "init sanitized JXC code"
-git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/jxc-new.git
-git push -u origin main
+```text
+https://github.com/youthyoung2025/jxc-new
 ```
 
-### 方式二：使用 GitHub CLI
+仓库包含服务端 2.9.0 源码、Flutter Android 0.3.1+10 源码和安装包。服务端源码位于项目根目录，客户端源码位于 `jxc_flutter/`，APK 位于 `releases/`。
 
-```bash
-gh repo create jxc-new --private --source=. --remote=origin --push
-```
-
-### 认证
-
-推荐使用 GitHub Personal Access Token 或 SSH Key，不要把 token 写进代码或 `.env`。
+仓库不包含真实数据库、`.env`、备份、运行日志或服务器凭据。提交代码前请检查这些文件没有被加入版本控制。
 
 ## 生产领料
 
@@ -78,4 +59,4 @@ docs/JXC系统更新日志_20261129.md
 - 不要提交 `.env`
 - 不要提交 `*.db`、`backups/`、`pg/`、导入导出表和日志
 - 首次部署后修改默认管理员密码
-- GitHub 仓库务必设置为 Private
+- APK 当前沿用开发机调试证书，正式对外分发前应更换为正式发布证书

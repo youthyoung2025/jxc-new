@@ -36,3 +36,15 @@ mobile/.flutter-plugins-dependencies
 mobile/android/app/debug/
 mobile/android/app/profile/
 mobile/android/app/release/
+
+# Flutter / Android client
+jxc_flutter/.dart_tool/
+jxc_flutter/build/
+jxc_flutter/.flutter-plugins
+jxc_flutter/.flutter-plugins-dependencies
+jxc_flutter/android/.gradle/
+jxc_flutter/android/local.properties
+jxc_flutter/android/app/debug/
+jxc_flutter/android/app/profile/
+jxc_flutter/android/app/release/
+jxc_flutter/*.iml
